@@ -5,6 +5,9 @@ Sync logic and storage live in ``db.py``; HTTP retry/chunking lives in
 the generation-vs-price chart.
 """
 
+import faulthandler
+faulthandler.enable()
+
 import os
 from datetime import datetime, timedelta
 
